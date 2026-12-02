@@ -1,0 +1,32 @@
+[
+  {
+    "question": "How do I buy a vehicle?",
+    "answer": "Choose a car and open its page. Then chat with us on WhatsApp, book an inspection, or ask to proceed to payment. We confirm the car is still available and agree the final price with you before any money moves.",
+    "order": 1
+  },
+  {
+    "question": "Can I inspect a car before buying?",
+    "answer": "Yes, and we encourage it. Book an inspection online, pick a day and a location, and bring your own mechanic if you like. Please wait for our confirmation before you set out.",
+    "order": 2
+  },
+  {
+    "question": "Does paying mean the car is mine?",
+    "answer": "We confirm your payment, give you a receipt, and then hand over the car with its papers. Check the papers against the car before you pay. Ask us on WhatsApp if anything is unclear.",
+    "order": 3
+  },
+  {
+    "question": "How do I sell my car to Kaystech Autos?",
+    "answer": "Fill in the form in the Sell your car section with your details and your car’s details. We reply on WhatsApp to agree a time to inspect the car, then make you an offer. You can also trade in your car or leave it with us on consignment.",
+    "order": 4
+  },
+  {
+    "question": "How many photos should I upload?",
+    "answer": "Send at least 8 clear photos: the front, the back, both sides, the interior, the dashboard, the engine and the odometer. You can send them in the WhatsApp chat after you submit the form.",
+    "order": 5
+  },
+  {
+    "question": "How do I contact Kaystech Autos?",
+    "answer": "Tap the WhatsApp button on any page, call 0905 583 7928, 0708 428 0524 or 0812 149 9170, or email kaystechautos02@gmail.com. You can also visit either of our two locations off AIT Road in Alagbado.",
+    "order": 6
+  }
+]
