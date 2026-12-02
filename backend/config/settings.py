@@ -96,6 +96,12 @@ STORAGES = {
     'staticfiles': {'BACKEND': 'whitenoise.storage.CompressedStaticFilesStorage'},
 }
 
+# Car photos go to Cloudinary when CLOUDINARY_URL is set (live server).
+# Without it (local work with no key), photos fall back to the local media folder.
+if os.environ.get('CLOUDINARY_URL'):
+    INSTALLED_APPS += ['cloudinary_storage', 'cloudinary']
+    STORAGES['default'] = {'BACKEND': 'cloudinary_storage.storage.MediaCloudinaryStorage'}
+
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 # The website calls the API from another address, so that address must be allowed.

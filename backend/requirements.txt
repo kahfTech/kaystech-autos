@@ -8,3 +8,5 @@ gunicorn>=22,<24
 Pillow>=10.4
 # Needed only when you switch the database to PostgreSQL:
 psycopg[binary]>=3.2,<4
+cloudinary>=1.40
+django-cloudinary-storage>=0.3.0
