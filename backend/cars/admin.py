@@ -44,20 +44,20 @@ class CarAdmin(admin.ModelAdmin):
 
 @admin.register(Inspection)
 class InspectionAdmin(admin.ModelAdmin):
-    list_display = ('name', 'phone', 'car', 'date', 'time', 'location', 'status', 'created_at')
+    list_display = ('name', 'phone', 'email', 'car', 'date', 'time', 'location', 'status', 'created_at')   # Inspection
     list_editable = ('status',)
     list_filter = ('status', 'location')
-    search_fields = ('name', 'phone', 'car__make', 'car__model')
+    search_fields = ('name', 'phone', 'email', 'car__make', 'car__model')                                  # Inspection
     date_hierarchy = 'date'
     readonly_fields = ('created_at',)
 
 
 @admin.register(Enquiry)
 class EnquiryAdmin(admin.ModelAdmin):
-    list_display = ('name', 'phone', 'kind', 'car_text', 'status', 'created_at')
+    list_display = ('name', 'phone', 'email', 'kind', 'car_text', 'status', 'created_at')                  # Enquiry
     list_editable = ('status',)
     list_filter = ('status', 'kind')
-    search_fields = ('name', 'phone', 'car_text', 'details')
+    search_fields = ('name', 'phone', 'email', 'car_text', 'details')                                      # Enquiry
     readonly_fields = ('created_at',)
 
 

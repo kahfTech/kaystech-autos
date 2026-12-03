@@ -17,6 +17,7 @@ function Inspection({ cars, selectedId, onSelect }) {
       ['Car', car ? describeCar(car) : 'Not decided yet'],
       ['Name', values.name],
       ['Phone', values.phone],
+      ['email', values.email],
       ['Date', values.date],
       ['Time', values.time],
       ['Location', values.location],
@@ -29,6 +30,7 @@ function Inspection({ cars, selectedId, onSelect }) {
       car: values.car || null,
       name: values.name,
       phone: values.phone,
+      email: values.email,
       date: values.date,
       time: values.time,
       location: values.location,
@@ -77,6 +79,10 @@ function Inspection({ cars, selectedId, onSelect }) {
               <label>
                 Phone number
                 <input name="phone" type="tel" autoComplete="tel" required />
+              </label>
+              <label className="full">
+                Email address
+                <input name="email" type="email" autoComplete="email" required />
               </label>
               <label>
                 Date

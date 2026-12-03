@@ -1458,3 +1458,8 @@ address {
     transition: none !important;
   }
 }
+
+.button-primary { background: #0b2239; color: #fff; border: 1px solid #0b2239; }
+.button-primary:hover:not(:disabled) { background: #14385c; }
+.button:disabled { opacity: 0.6; cursor: not-allowed; }
+.form-status-error { color: #b42318; }

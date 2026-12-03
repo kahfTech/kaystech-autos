@@ -56,7 +56,8 @@ class InspectionSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Inspection
-        fields = ['car', 'name', 'phone', 'date', 'time', 'location', 'note']
+        fields = ['car', 'name', 'phone', 'email', 'date', 'time', 'location', 'note']
+        extra_kwargs = {'email': {'required': True, 'allow_blank': False}}
 
     def validate_phone(self, value):
         return clean_phone(value)
@@ -70,7 +71,8 @@ class InspectionSerializer(serializers.ModelSerializer):
 class EnquirySerializer(serializers.ModelSerializer):
     class Meta:
         model = Enquiry
-        fields = ['kind', 'name', 'phone', 'car_text', 'details']
+        fields = ['kind', 'name', 'phone', 'email', 'car_text', 'details']
+        extra_kwargs = {'email': {'required': True, 'allow_blank': False}}
 
     def validate_phone(self, value):
         return clean_phone(value)

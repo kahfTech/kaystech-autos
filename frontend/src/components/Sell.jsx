@@ -28,6 +28,7 @@ function buildMessage(values) {
     ['Request', values.request],
     ['Name', values.name],
     ['Phone', values.phone],
+    ['email', values.email],
     ['Car', values.car],
     ['Details', values.details],
   ])}`;
@@ -38,6 +39,7 @@ function toPayload(values) {
     kind: values.request,
     name: values.name,
     phone: values.phone,
+    email: values.email,
     car_text: values.car || '',
     details: values.details,
   };
@@ -99,6 +101,10 @@ function Sell() {
               <label>
                 Phone number
                 <input name="phone" type="tel" autoComplete="tel" required />
+              </label>
+              <label className="full">
+                Email address
+                <input name="email" type="email" autoComplete="email" required />
               </label>
               <label className="full">
                 Car make, model and year (optional)
